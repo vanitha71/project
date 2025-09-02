@@ -1,0 +1,25 @@
+def show_cabs():
+    cabs = {
+        "UberGo": 100,
+        "UberX": 150,
+        "UberXL": 200
+    }
+    print("\nAvailable Cabs:")
+    for cab, price in cabs.items():
+        print(f"{cab}: ₹{price}")
+    return cabs
+
+def book_cab(cabs):
+    choice = input("\nEnter the cab you want to book: ")
+    if choice in cabs:
+        print(f"\n✅ {choice} booked successfully! Please pay ₹{cabs[choice]}.")
+    else:
+        print("\n❌ Invalid cab selected.")
+
+def main():
+    print("=== Welcome to QuickCab ===")
+    cabs = show_cabs()
+    book_cab(cabs)
+
+if __name__ == "__main__":
+    main()
